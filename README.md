@@ -1,6 +1,6 @@
 # chineseProgram
 
-> 在线页面（GitHub Pages）：<https://mjyol124.github.io/chineseProgram/>　·　本项目由 AI 大量协助编写与修改。
+> 在线页面：<https://a3eac758050fc6f8f.app.workbuddy.host/chineseProgram/?sharecode=VROMHHLJ7W>　·　本项目由 AI 大量协助编写与修改。
 
 一个使用**中文标识符**编写的 C++ 入门练习项目，基于 Visual Studio 解决方案「奇怪的想法」。核心思路是用中文命名的结构体和函数封装基础数据类型、标准输入输出与类型转换，让 C++ 的入门代码读起来更直观。
 
